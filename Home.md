@@ -1,1 +1,1 @@
-Welcome to the ksklib wiki!
+Ksklib'e hoşgeldin!
